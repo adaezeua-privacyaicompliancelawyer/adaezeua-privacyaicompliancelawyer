@@ -6,8 +6,6 @@ I help financial services and tech organisations navigate multi-jurisdictional c
 
 Currently based in Lagos. Relocating to Dublin in 2027 for the MA in Data Protection and Privacy Law at Dublin City University.
 
----
-
 ### CORE FOCUS AREAS
 
 - AI governance and risk classification under the EU AI Act and NIST AI RMF
@@ -15,19 +13,13 @@ Currently based in Lagos. Relocating to Dublin in 2027 for the MA in Data Protec
 - Cross-border data transfers between the EU and Africa (SCCs, TIAs, adequacy gaps)
 - Privacy programme design for fintech and payments infrastructure
 
----
-
 ### PORTFOLIO
 
 - [AI System Inventory & Risk Classification](https://github.com/adaezeua-privacyaicompliancelawyer/ai-system-inventory-risk-classification) - Multi-jurisdictional risk classification for a fintech scenario, mapping 10 AI systems across the EU AI Act, GDPR, NDPA 2023, and NIST AI RMF.
 
----
-
 ### BACKGROUND
 
-Barrister-at-Law (BL, Nigerian Law School) and LLB (University of Nigeria, Nsukka). CIPP/E and AIGP certified. Regulatory risk advisory at B.M. Udebuana & Associates. Previously founded and ran a cross-border credentialing consultancy managing personal data flows across Nigeria, the UK, and Canada.
-
----
+Barrister-at-Law (BL, Nigerian Law School) and LLB (University of Nigeria, Nsukka). CIPP/E and AIGP certified. Regulatory risk advisory at B.M. Udebuana & Associates. Previously founded and ran a cross-border credentialing consultancy managing personal data flows across Africa, Asia, to the Unites Stated of America.
 
 ### CONNECT
 
