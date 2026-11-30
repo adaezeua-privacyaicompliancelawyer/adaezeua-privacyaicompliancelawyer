@@ -9,7 +9,7 @@ I advise tech and fintech organizations on practical compliance for the **EU AI 
 - **AI Governance & Risk:** Operationalizing the EU AI Act, ISO/IEC 42001, and NIST AI RMF.
 - **Privacy & AI Impact Assessments:** Conducting DPIAs, FRIAs, and algorithmic risk reviews.
 - **AI Vendor Due Diligence:** Drafting DPAs, AI addenda, and third-party SaaS/LLM contracts.
-- **Data Transfers:** Managing SCCs, TIAs, and EU–US Data Privacy Framework compliance.
+- **Data Transfers:** Managing SCCs, TIAs, and EU-US Data Privacy Framework compliance.
 
 
 ### Featured Portfolio
