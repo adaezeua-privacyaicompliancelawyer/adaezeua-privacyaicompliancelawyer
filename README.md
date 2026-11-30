@@ -13,7 +13,7 @@ I advise tech and fintech organizations on practical compliance for the **EU AI 
 
 
 ### Featured Portfolio
-- **[AI System Inventory & Risk Classification](https://github.com)** — A multi-jurisdictional risk classification matrix mapping fintech AI use cases.
+- **[AI System Inventory & Risk Classification](https://github.com)** - A multi-jurisdictional risk classification matrix mapping fintech AI use cases.
 
 
 ### Credentials & Connect
