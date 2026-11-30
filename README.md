@@ -1,28 +1,24 @@
 # Hi, I'm Adaeze Udebuana, CIPP/E, AIGP
 
-Data Protection & AI Governance Specialist | Nigerian-Qualified Barrister-at-Law
+**Data Protection & AI Governance Specialist | Common-Law Qualified Lawyer (BL & LLB)**
 
-I help financial services and tech organisations navigate multi-jurisdictional compliance across European and African regulatory regimes, specialising in the EU AI Act, GDPR, and Nigeria's NDPA 2023.
+I advise tech and fintech organizations on practical compliance for the **EU AI Act**, **GDPR**, **ISO/IEC 42001**, and **NIST AI RMF**. I am scheduled to relocate to **Dublin, Ireland in 2027** for an MA in Data Protection and Privacy Law at Dublin City University (DCU).
 
-Currently based in Lagos. Relocating to Dublin in 2027 for the MA in Data Protection and Privacy Law at Dublin City University.
+---
 
-### CORE FOCUS AREAS
+### Core Focus Areas
+- **AI Governance & Risk:** Operationalizing the EU AI Act, ISO/IEC 42001, and NIST AI RMF.
+- **Privacy & AI Impact Assessments:** Conducting DPIAs, FRIAs, and algorithmic risk reviews.
+- **AI Vendor Due Diligence:** Drafting DPAs, AI addenda, and third-party SaaS/LLM contracts.
+- **Data Transfers:** Managing SCCs, TIAs, and EU–US Data Privacy Framework compliance.
 
-- AI governance and risk classification under the EU AI Act and NIST AI RMF
-- Vendor due diligence, DPIA structuring, and DPA redlining for AI-powered tools
-- Cross-border data transfers between the EU and Africa (SCCs, TIAs, adequacy gaps)
-- Privacy programme design for fintech and payments infrastructure
+---
 
-### PORTFOLIO
+### Featured Portfolio
+- **[AI System Inventory & Risk Classification](https://github.com)** — A multi-jurisdictional risk classification matrix mapping fintech AI use cases.
 
-- [AI System Inventory & Risk Classification](https://github.com/adaezeua-privacyaicompliancelawyer/ai-system-inventory-risk-classification) - Multi-jurisdictional risk classification for a fintech scenario, mapping 10 AI systems across the EU AI Act, GDPR, NDPA 2023, and NIST AI RMF.
+---
 
-### BACKGROUND
-
-Barrister-at-Law (BL, Nigerian Law School) and LLB (University of Nigeria, Nsukka). CIPP/E and AIGP certified. Regulatory risk advisory at B.M. Udebuana & Associates. Previously founded and ran a cross-border credentialing consultancy managing personal data flows across Africa, Asia, to the Unites Stated of America.
-
-### CONNECT
-
-[LinkedIn](https://www.linkedin.com/in/adaeze-udebuana-cipp-e-aigp-b4099316a)
-
-Open to collaborations on AI governance, privacy engineering, and European data protection opportunities ahead of my move to Dublin.
+### Credentials & Connect
+- **Certifications:** CIPP/E & AIGP (IAPP) | **Background:** Regulatory compliance advisory and cross-border credentialing consultancy.
+- **Connect:** [LinkedIn](https://linkedin.com) (Open to EU AI Act and privacy opportunities ahead of Dublin 2027).
