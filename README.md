@@ -18,4 +18,4 @@ I advise tech and fintech organizations on practical compliance for the **EU AI 
 
 ### Credentials & Connect
 - **Certifications:** CIPP/E & AIGP (IAPP) | **Background:** Regulatory compliance advisory and cross-border credentialing consultancy.
-- **Connect:** [LinkedIn](https://linkedin.com) (Open to EU AI Act and privacy opportunities ahead of Dublin 2027).
+- **Connect:** [LinkedIn](https://linkedin.com) (Looking to discuss my Repositories? Reach out on Linkedin).
