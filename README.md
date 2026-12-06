@@ -2,7 +2,7 @@
 
 **Data Protection & AI Governance Specialist | Common-Law Qualified Lawyer (BL & LLB)**
 
-I advise tech and fintech organizations on practical compliance for the **EU AI Act**, **GDPR**, **ISO/IEC 42001**, and **NIST AI RMF**. I am scheduled to relocate to **Dublin, Ireland in 2027** for an MA in Data Protection and Privacy Law at Dublin City University (DCU).
+I advise tech and fintech organizations on practical compliance for the **EU AI Act**, **GDPR**, **ISO/IEC 42001**, and **NIST AI RMF**.  
 
 
 ### Core Focus Areas
