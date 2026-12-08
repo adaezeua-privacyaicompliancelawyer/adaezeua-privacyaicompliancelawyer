@@ -20,4 +20,4 @@ I advise tech companies, financial institutions, and privacy consultancies on pr
 ### Availability & Contact
 * **Certifications:** Certified Information Privacy Professional/Europe (**CIPP/E**) & Artificial Intelligence Governance Professional (**AIGP**) - IAPP
 * **Availability:** Available immediately for remote **B2B Contract / Fractional DPO & AI Governance engagements** and full-time roles aligned with UK/EU business hours.
-* **Connect:** [LinkedIn](https://www.linkedin.com/in/adaeze-udebuana-cipp-e-aigp-b4099316a) | Email: `adaezeua@email.com`
+* **Connect:** [LinkedIn](https://www.linkedin.com/in/adaeze-udebuana-cipp-e-aigp-b4099316a) | Email: `adaezeua@gmail.com`
