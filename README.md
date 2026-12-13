@@ -12,7 +12,7 @@ I advise tech companies, financial institutions, and privacy consultancies on pr
 * **[AI Vendor Due Diligence & Contract Negotiation Schedule: Fireflies.ai](https://github.com/adaezeua-privacyaicompliancelawyer/fireflies-ai-gdpr-vendor-assessment)**  
   *Conditional-Go* vendor assessment auditing ToS, DPA, and 16 US sub-processors (6 LLM/audio providers). Covers GDPR Art. 9 voice biometrics (AssemblyAI), *Schrems II* / FISA 702 TIAs, EDPB WP 248 DPIA triggers, ISO/IEC 42001, and a prioritized schedule of contract amendments.
 * **[Larkfield Credit: Google Cloud Vertex AI Governance Gap Analysis](https://github.com/adaezeua-privacyaicompliancelawyer/vertex-ai-governance-gap-analysis)**  
-  11-page board paper advising a Central Bank of Ireland-regulated lender on deploying two Gemini/Vertex AI tools. Maps EU AI Act Annex III high-risk provider duties, CJEU *SCHUFA* human oversight, and GCP contract gaps.
+  10-page board paper advising a Central Bank of Ireland-regulated lender on deploying two Gemini/Vertex AI tools. Maps EU AI Act Annex III high-risk provider duties, CJEU *SCHUFA* human oversight, and GCP contract gaps.
 * **[ZenithPay: Multi-Jurisdictional AI System Inventory & Risk Classification](https://github.com/adaezeua-privacyaicompliancelawyer/ai_system_inventory_classification)**  
   5-sheet Excel governance model classifying 10 fintech AI systems across the EU AI Act, GDPR, and NDPA 2023, mapped to NIST AI RMF (Govern, Map, Measure, Manage) controls.
 
