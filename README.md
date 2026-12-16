@@ -1,27 +1,32 @@
-# Hi, I'm Adaeze Udebuana, CIPP/E, AIGP
-**AI Governance & Data Privacy Lawyer | Common-Law Qualified (BL & LLB) | GMT+1 (UK/EU Hours)**
+# Adaeze Ann Udebuana
 
-I advise tech companies, financial institutions, and privacy consultancies on practical compliance for the **EU AI Act**, **GDPR**, **ISO/IEC 42001**, **NIST AI RMF**, and **NDPA 2023**. I translate complex regulatory obligations into audit-grade controls, board-ready risk assessments, and defensible vendor contracts.
+Data protection and AI governance lawyer. Barrister and Solicitor of the Supreme Court of Nigeria, CIPP/E and AIGP. Based in Nigeria and working UK and EU hours.
 
-### Featured Governance & Privacy Portfolio
+Most of my work sits where the EU AI Act, the GDPR and the Nigeria Data Protection Act 2023 meet financial services: credit scoring, payments, cross-border transfers between Nigeria and Europe, and the vendors fintechs rely on.
 
-* **[ZenithPay Privacy Compliance Set](https://github.com/adaezeua-privacyaicompliancelawyer/zenithpay-privacy-compliance-set)**  
-  A full data protection and AI governance programme for a fintech group in Ireland, the UK and Nigeria, in nineteen documents: record of processing, DPIA for AI credit scoring (Art 22, the AI Act after the Digital Omnibus, a fundamental rights assessment), an Art 28 agreement with a biometric KYC vendor, a 13-route transfer map, rights procedure, breach plan covering the GDPR, NDPA and DORA, privacy notice, data protection policy with retention schedule, and an AI use policy. Then the test: a reply to a DPC information notice after a vendor breach, and an ISO/IEC 42001 internal audit of the AI management system. Then the evidence that it runs: breach and processor registers, legitimate interests assessments, a DPO decision log, training and monitoring records.
-* **[The EU-Nigeria Data Corridor: Bidirectional Transfer Governance After GAID 2025](https://github.com/adaezeua-privacyaicompliancelawyer/eu-nigeria-data-corridor)**  
-  20-page advisory note for a Dublin outsourced-DPO consultancy onboarding a Nigerian payments group. Maps six data flows across GDPR Chapter V and *Schrems II*, NDPA 2023 Part VIII and GAID 2025 Schedule 5, and the CBN's 2027 payment data localisation circular, with a Transfer Register, Risk Register and sequenced Implementation Requirements.
-* **[AI Vendor Due Diligence & Contract Negotiation Schedule: Fireflies.ai](https://github.com/adaezeua-privacyaicompliancelawyer/fireflies-ai-gdpr-vendor-assessment)**  
-  *Conditional-Go* vendor assessment auditing ToS, DPA, and 16 US sub-processors (6 LLM/audio providers). Covers GDPR Art. 9 voice biometrics (AssemblyAI), *Schrems II* / FISA 702 TIAs, EDPB WP 248 DPIA triggers, ISO/IEC 42001, and a prioritized schedule of contract amendments.
-* **[Larkfield Credit: Google Cloud Vertex AI Governance Gap Analysis](https://github.com/adaezeua-privacyaicompliancelawyer/vertex-ai-governance-gap-analysis)**  
-  10-page board paper advising a Central Bank of Ireland-regulated lender on deploying two Gemini/Vertex AI tools. Maps EU AI Act Annex III high-risk provider duties, CJEU *SCHUFA* human oversight, and GCP contract gaps.
-* **[ZenithPay: Multi-Jurisdictional AI System Inventory & Risk Classification](https://github.com/adaezeua-privacyaicompliancelawyer/ai_system_inventory_classification)**  
-  5-sheet Excel governance model classifying 10 fintech AI systems across the EU AI Act, GDPR, and NDPA 2023, mapped to NIST AI RMF (Govern, Map, Measure, Manage) controls.
+**I'm happy to walk anyone through any of the pieces below on a call, including the reasoning behind each judgment and the points I expect to be challenged on.** The easiest way to reach me is [LinkedIn](https://www.linkedin.com/in/adaeze-udebuana-cipp-e-aigp-b4099316a).
 
-### Core Practice Areas
-* **AI Governance & Assurance:** EU AI Act risk classification, ISO/IEC 42001 & 42005 readiness, NIST AI RMF, Fundamental Rights Impact Assessments (FRIAs), and pre-deployment LLM testing.
-* **Cross-Border Privacy & Transfers:** GDPR & NDPA compliance audits, DPIAs, Standard Contractual Clauses (SCCs), and Transfer Impact Assessments (TIAs).
-* **Commercial & Vendor Contracting:** Drafting and redlining DPAs, AI addenda, MSAs, and third-party SaaS/AI procurement terms.
+## Portfolio
 
-### Availability & Contact
-* **Certifications:** Certified Information Privacy Professional/Europe (**CIPP/E**) & Artificial Intelligence Governance Professional (**AIGP**) - IAPP
-* **Availability:** Available immediately for remote **B2B Contract / Fractional DPO & AI Governance engagements** and full-time roles aligned with UK/EU business hours.
-* **Connect:** [LinkedIn](https://www.linkedin.com/in/adaeze-udebuana-cipp-e-aigp-b4099316a)
+**[ZenithPay Privacy Compliance Set](https://github.com/adaezeua-privacyaicompliancelawyer/zenithpay-privacy-compliance-set)**
+A privacy and AI governance programme for a fictional fintech group in Ireland, the UK and Nigeria, in nineteen documents. It starts with the record of processing and a DPIA for AI credit scoring, runs through transfers, rights, breach response and policy, and is then tested twice: once by the regulator after a vendor breach, once by an internal ISO/IEC 42001 audit. The last seven documents are the records that show the programme actually running.
+
+**[The EU-Nigeria Data Corridor](https://github.com/adaezeua-privacyaicompliancelawyer/eu-nigeria-data-corridor)**
+A 20-page advice note for a Dublin outsourced-DPO firm taking on a Nigerian payments client. Six data flows, two legal systems and the CBN's 2027 localisation rule. The short version: the outbound Nigerian flows are the real problem, not the inbound European ones.
+
+**[Fireflies.ai vendor due diligence](https://github.com/adaezeua-privacyaicompliancelawyer/fireflies-ai-gdpr-vendor-assessment)**
+Should a company let an AI meeting assistant record its calls? A review of the vendor's terms, DPA and 16 US sub-processors, with the contract changes needed before anyone says yes.
+
+**[Larkfield Credit: Vertex AI gap analysis](https://github.com/adaezeua-privacyaicompliancelawyer/vertex-ai-governance-gap-analysis)**
+A 10-page board paper for an Irish lender planning two tools on Google's Vertex AI. One can launch with conditions; the other is a high-risk credit system and the lender, not Google, carries most of the work.
+
+**[ZenithPay AI system inventory](https://github.com/adaezeua-privacyaicompliancelawyer/ai_system_inventory_classification)**
+A spreadsheet classifying ten fintech AI systems under the AI Act, the GDPR and the NDPA, mapped to the NIST AI RMF. Worth a look for the four systems that look high risk and are not.
+
+## What I work on
+
+AI Act classification, fundamental rights impact assessments and ISO/IEC 42001 readiness; DPIAs, transfer assessments and SCCs under the GDPR and the NDPA; and the contracts around all of it, from DPAs to AI vendor terms.
+
+## Availability
+
+Open to remote contract work, including fractional DPO and AI governance engagements, and to full-time roles on UK or EU hours. [LinkedIn](https://www.linkedin.com/in/adaeze-udebuana-cipp-e-aigp-b4099316a)
